@@ -1,0 +1,241 @@
+﻿/* Scene Variations Refresh */
+.home-wow__hero-scene,
+.catalog-wow__scene,
+.about-wow__scene,
+.contacts-wow__scene,
+.delivery-wow__scene,
+.auth-wow__scene {
+  min-height: 230px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 168, 210, 0.34);
+  background:
+    radial-gradient(300px 140px at 100% 0%, rgba(203, 219, 255, 0.2), transparent 70%),
+    radial-gradient(240px 120px at 0% 100%, rgba(255, 210, 231, 0.22), transparent 70%),
+    rgba(255, 255, 255, 0.78);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+  padding: 16px;
+  display: grid;
+}
+
+.hero-panel {
+  height: 100%;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 165, 209, 0.34);
+  background: rgba(255, 255, 255, 0.86);
+  padding: 18px;
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+
+.hero-panel__label {
+  width: fit-content;
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: rgba(255, 196, 225, 0.42);
+  color: #7f4a76;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.hero-panel__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.hero-panel__item,
+.hero-panel__list > div {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 168, 210, 0.28);
+  background: rgba(255, 249, 252, 0.92);
+  padding: 14px;
+  display: grid;
+  gap: 4px;
+}
+
+.hero-panel__item strong,
+.hero-panel__list strong {
+  color: #4d2f59;
+  font-size: 20px;
+  line-height: 1.05;
+}
+
+.hero-panel__item span,
+.hero-panel__list span {
+  color: #7c6485;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.hero-panel__list {
+  display: grid;
+  gap: 10px;
+}
+
+.hero-panel--home .hero-panel__item:nth-child(2),
+.hero-panel--delivery .hero-panel__list > div:nth-child(2) {
+  background: linear-gradient(145deg, #fff8e7, #fff2c8);
+}
+
+.hero-panel--catalog .hero-panel__list > div:nth-child(2),
+.hero-panel--auth .hero-panel__list > div:nth-child(2) {
+  background: linear-gradient(145deg, #eef5ff, #e3edff);
+}
+
+.hero-panel--contacts .hero-panel__list > div:first-child,
+.hero-panel--about .hero-panel__list > div:first-child {
+  background: linear-gradient(145deg, #fff3fa, #ffe3f1);
+}
+
+@media (max-width: 680px) {
+  .home-wow__hero-scene,
+  .catalog-wow__scene,
+  .about-wow__scene,
+  .contacts-wow__scene,
+  .delivery-wow__scene,
+  .auth-wow__scene {
+    min-height: 200px;
+    padding: 12px;
+  }
+
+  .hero-panel {
+    padding: 14px;
+  }
+
+  .hero-panel__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Home scene restored */
+.home-wow__hero-scene {
+  position: relative;
+  min-height: clamp(220px, 30vw, 280px);
+  border-radius: 26px;
+  border: 1px solid rgba(255, 172, 214, 0.42);
+  background:
+    radial-gradient(300px 180px at 72% 12%, rgba(180, 217, 255, 0.46), transparent 66%),
+    radial-gradient(260px 180px at 18% 18%, rgba(255, 204, 230, 0.58), transparent 70%),
+    linear-gradient(160deg, #fff9fd 0%, #fff2f9 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.5),
+    0 8px 18px rgba(255, 138, 194, 0.08);
+  overflow: hidden;
+  padding: 20px;
+  display: block;
+}
+
+.home-wow__scene-ribbon {
+  position: absolute;
+  width: 220px;
+  height: 58px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(255, 170, 215, 0.16), rgba(255, 224, 160, 0.14));
+  filter: blur(1px);
+}
+
+.home-wow__scene-ribbon--left {
+  left: -44px;
+  top: 24px;
+  transform: rotate(-14deg);
+}
+
+.home-wow__scene-ribbon--right {
+  right: -48px;
+  bottom: 18px;
+  transform: rotate(12deg);
+  background: linear-gradient(90deg, rgba(160, 210, 255, 0.16), rgba(255, 175, 220, 0.14));
+}
+
+.home-wow__scene-badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #5c3567;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 169, 211, 0.48);
+}
+
+.home-wow__scene-grid {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 10px;
+  padding-top: 34px;
+}
+
+.home-wow__scene-tile {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 166, 210, 0.4);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 14px 24px rgba(255, 126, 189, 0.16);
+}
+
+.home-wow__scene-tile--main {
+  grid-row: span 2;
+  background:
+    radial-gradient(220px 120px at 20% 0%, rgba(255, 220, 238, 0.5), transparent 72%),
+    rgba(255, 255, 255, 0.92);
+}
+
+.home-wow__scene-kicker {
+  width: fit-content;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #fff8fc;
+  background: linear-gradient(135deg, #ff73b6, #ff9fd0);
+}
+
+.home-wow__scene-tile strong {
+  color: #5a3563;
+  font-size: 17px;
+  line-height: 1.15;
+}
+
+.home-wow__scene-tile p {
+  margin: 0;
+  color: #7b6284;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1100px) {
+  .home-wow__hero-scene {
+    min-height: 240px;
+  }
+
+  .home-wow__scene-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-wow__scene-tile--main {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  .home-wow__hero-scene {
+    min-height: 210px;
+  }
+
+  .home-wow__scene-grid {
+    padding-top: 28px;
+  }
+}
+

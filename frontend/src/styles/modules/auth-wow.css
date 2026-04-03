@@ -1,0 +1,178 @@
+﻿/* Auth WOW Final */
+.auth-wow {
+  display: grid;
+  gap: 24px;
+}
+
+.auth-wow__hero,
+.auth-wow__card {
+  border-radius: 32px;
+  border: 1px solid rgba(255, 173, 214, 0.28);
+  background:
+    radial-gradient(circle at top left, rgba(255, 223, 238, 0.58), transparent 28%),
+    radial-gradient(circle at top right, rgba(255, 239, 194, 0.28), transparent 24%),
+    rgba(255, 255, 255, 0.94);
+  box-shadow: 0 22px 38px rgba(255, 126, 189, 0.1);
+}
+
+.auth-wow__hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding: 30px;
+}
+
+.auth-wow__intro {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+
+.auth-wow__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255, 241, 247, 0.96);
+  color: #8d5776;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.auth-wow__title {
+  margin: 0;
+  color: #43244f;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 0.96;
+}
+
+.auth-wow__text {
+  margin: 0;
+  max-width: 60ch;
+  color: #735f7c;
+  line-height: 1.7;
+}
+
+.auth-wow__card {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.auth-wow__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 20px;
+  background: rgba(255, 241, 248, 0.9);
+}
+
+.auth-wow__tab {
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: transparent;
+  color: #70467d;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.auth-wow__tab--active {
+  color: #fff8fc;
+  background: linear-gradient(135deg, #ff73b6, #ff9fd0);
+  box-shadow: 0 12px 20px rgba(255, 101, 173, 0.18);
+}
+
+.auth-wow__form-head {
+  margin-top: 20px;
+}
+
+.auth-wow__form-head h2 {
+  margin: 0;
+  color: #4c2b57;
+  font-size: 28px;
+}
+
+.auth-wow__form-head p {
+  margin: 8px 0 0;
+  color: #7b6683;
+  line-height: 1.65;
+}
+
+.auth-wow__form {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+  min-width: 0;
+}
+
+.auth-wow__card .form-field {
+  gap: 8px;
+  min-width: 0;
+}
+
+.auth-wow__card .form-field label {
+  color: #64436d;
+  font-weight: 700;
+}
+
+.auth-wow__card .input {
+  width: 100%;
+  max-width: 100%;
+  min-height: 50px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 191, 221, 0.62);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.74);
+  box-sizing: border-box;
+}
+
+.auth-wow__card .input:focus {
+  border-color: rgba(255, 120, 184, 0.72);
+  box-shadow: 0 0 0 4px rgba(255, 182, 218, 0.22);
+}
+
+.auth-wow__error {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(255, 239, 239, 0.92);
+  border: 1px solid rgba(239, 148, 148, 0.34);
+  color: #ab4343;
+}
+
+.auth-wow__submit {
+  min-height: 50px;
+  font-size: 15px;
+}
+
+.auth-wow__loading {
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  min-height: 220px;
+  color: #6f4d79;
+}
+
+@media (max-width: 680px) {
+  .auth-wow__hero,
+  .auth-wow__card {
+    padding: 18px;
+    border-radius: 24px;
+  }
+
+  .auth-wow__title {
+    font-size: clamp(30px, 11vw, 42px);
+  }
+  .auth-wow__form-head h2 {
+    font-size: 24px;
+  }
+}
+
+.cart-item__remove {
+  display: none !important;
+}
+
